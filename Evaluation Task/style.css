@@ -1,0 +1,321 @@
+
+/* =========================
+   1. BASIC STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    background: #F8FAFC;
+    color: #0F172A;
+}
+
+
+/* =========================
+   2. MAIN CONTAINER
+========================= */
+
+.app-container {
+    max-width: 650px;
+
+    margin: 40px auto;
+    padding: 25px;
+
+    background: white;
+
+    border: 1px solid #CBD5E1;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+
+/* =========================
+   3. HEADER
+========================= */
+
+header {
+    border-bottom: 1px solid #CBD5E1;
+    padding-bottom: 15px;
+}
+
+header h2 {
+    color: #2563EB;
+}
+
+header p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+
+/* =========================
+   4. WELCOME SECTION
+========================= */
+
+.welcome {
+    padding: 20px 0;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+
+/* =========================
+   5. ADD TASK SECTION
+========================= */
+
+.add-section {
+    background: #F1F5F9;
+
+    padding: 20px;
+
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.add-section h3 {
+    margin-top: 0;
+    font-size: 17px;
+}
+
+#task-form {
+    display: flex;
+    gap: 10px;
+}
+
+#task-input,
+#priority-select {
+    padding: 12px;
+
+    border: 1px solid #CBD5E1;
+    border-radius: 7px;
+
+    font-size: 13px;
+}
+
+#task-input {
+    flex: 1;
+    min-width: 0;
+}
+
+#task-input:focus,
+#priority-select:focus {
+    outline: none;
+    border-color: #2563EB;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+#task-form button {
+    padding: 12px 15px;
+
+    background: #2563EB;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    font-weight: bold;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================
+   6. TASK LIST
+========================= */
+
+.tasks-section h3 {
+    font-size: 19px;
+}
+
+#task-list {
+    padding: 0;
+    list-style: none;
+    margin-top: 15px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 14px;
+
+    margin-bottom: 12px;
+
+    background: white;
+
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+}
+
+
+/* =========================
+   7. PRIORITY COLORS
+========================= */
+
+.priority-high {
+    border-left: 5px solid #EF4444;
+}
+
+.priority-medium {
+    border-left: 5px solid #F59E0B;
+}
+
+.priority-low {
+    border-left: 5px solid #10B981;
+}
+
+
+/* =========================
+   8. TASK CONTENT
+========================= */
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.task-content input {
+    cursor: pointer;
+    accent-color: #2563EB;
+}
+
+.task-content span {
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   9. PRIORITY BADGES
+========================= */
+
+.priority-badge {
+    padding: 5px 9px;
+
+    border-radius: 15px;
+
+    font-size: 10px;
+    font-weight: bold;
+
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.priority-badge.high {
+    background: #FEE2E2;
+    color: #B91C1C;
+}
+
+.priority-badge.medium {
+    background: #FEF3C7;
+    color: #B45309;
+}
+
+.priority-badge.low {
+    background: #D1FAE5;
+    color: #047857;
+}
+
+
+/* =========================
+   10. COMPLETED TASK
+========================= */
+
+.task-item.completed {
+    opacity: 0.6;
+}
+
+.completed .task-text {
+    text-decoration: line-through;
+}
+
+
+/* =========================
+   11. DELETE BUTTON
+========================= */
+
+.delete-btn {
+    background: #EF4444;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    padding: 7px 10px;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   12. FOOTER
+========================= */
+
+footer {
+    margin-top: 20px;
+    padding-top: 10px;
+
+    border-top: 1px solid #CBD5E1;
+
+    color: #64748B;
+    font-size: 13px;
+}
+
+
+/* =========================
+   13. MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .app-container {
+        margin: 10px auto;
+        padding: 18px;
+    }
+
+    #task-form {
+        flex-direction: column;
+    }
+
+    #task-input,
+    #priority-select,
+    #task-form button {
+        width: 100%;
+    }
+
+    .task-item {
+        flex-wrap: wrap;
+    }
+
+}
